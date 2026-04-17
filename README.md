@@ -1,6 +1,6 @@
 # Hi, I'm Jack
 
-Senior Product Manager with 10 years in operations and product. I spent the first half of my career running fulfillment and delivery operations (FreshDirect, Google Express, JOKR), then moved into product management in HR/recruiting tech. Now I'm focused on AI-native products for operations — the space where my building experience and domain knowledge overlap.
+Senior Product Manager with 10 years in operations and product. I spent the first half of my career running fulfillment and delivery operations (FreshDirect, Google Express), then moved into product management in ops and HR/recruiting tech. Now I'm focused on AI-native products for operations — the space where my building experience and domain knowledge overlap.
 
 I build working AI prototypes to learn how these systems actually behave. These three projects are the result.
 
